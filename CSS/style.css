@@ -1,0 +1,66 @@
+/* Custom scrollbar */
+#todo-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+#todo-list::-webkit-scrollbar-track {
+    background: #fce4ec; 
+    border-radius: 10px;
+}
+
+#todo-list::-webkit-scrollbar-thumb {
+    background: #ec4899; 
+    border-radius: 10px;
+}
+
+#todo-list::-webkit-scrollbar-thumb:hover {
+    background: #db2777; 
+}
+
+/* Animasi hover untuk item todo */
+.todo-item {
+    transition: all 0.2s ease-in-out;
+}
+
+.todo-item:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Penyesuaian checkbox untuk warna pink */
+input[type="checkbox"] {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    border-radius: 0.25rem; 
+    border-width: 1px;
+    border-color: #fbcfe8; 
+    height: 1.15rem; 
+    width: 1.15rem;
+    cursor: pointer;
+    vertical-align: middle;
+    position: relative;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+input[type="checkbox"]:checked {
+    background-color: #ec4899; 
+    border-color: #ec4899;
+}
+
+input[type="checkbox"]:checked::before {
+    content: "\f00c"; /* Font Awesome check icon */
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    color: white;
+    font-size: 0.6rem;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+input[type="checkbox"]:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(236, 72, 153, 0.5); 
+}
